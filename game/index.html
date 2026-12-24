@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>Emberfall Vale — an open-world adventure</title>
+<meta name="description" content="Explore a living vale: village, forest, lake, ruins and Frostpeak. Four quests, real combat, day-night cycle, minimap and a frost brute boss.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720"></canvas>
+
+  <div id="title">
+    <div class="title-card">
+      <div class="flame">🔥</div>
+      <h1>EMBERFALL VALE</h1>
+      <p class="tag">An open-world adventure in one living valley</p>
+      <p class="story">The shrine flame is dying and something huge nests at Frostpeak.
+        Explore the village, Whisperwood Forest, Lake Lumen, the Sunmeadow and the
+        Ruins of the Old Vale. Help the villagers, earn the Ember Blade, and face the Frost Brute.</p>
+      <div class="controls">
+        <span><b>WASD / ←↑↓→ / click</b> move</span>
+        <span><b>Space</b> attack</span>
+        <span><b>E</b> talk</span>
+        <span><b>Q</b> potion</span>
+        <span><b>M</b> mute</span>
+        <span><b>Touch</b> joystick + buttons</span>
+      </div>
+      <div class="buttons">
+        <button id="btn-start" class="primary">▶ Start adventure</button>
+        <button id="btn-continue" class="hidden">↻ Continue saved game</button>
+        <button id="btn-new" class="hidden danger">✕ New game (erase save)</button>
+      </div>
+      <p class="foot">4 quests · day &amp; night · rain · minimap &amp; compass · progress auto-saves</p>
+    </div>
+  </div>
+
+  <div id="touch-ui" style="display:none">
+    <button id="btn-atk" aria-label="Attack">⚔<span>ATK</span></button>
+    <button id="btn-talk" aria-label="Talk">💬<span>TALK</span></button>
+    <button id="btn-potion" aria-label="Potion">🧪<span>HEAL</span></button>
+  </div>
+  <button id="btn-mute" aria-label="Mute">🔊</button>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
